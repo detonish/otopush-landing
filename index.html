@@ -1975,9 +1975,9 @@
           <div class="modal-step">
             <div class="modal-step-num">1</div>
             <div class="modal-step-content">
-              <h4>Paga tu reserva</h4>
+              <h4 id="modal-step1-title">Paga tu reserva</h4>
               <p id="modal-step1-desc">$60.000 CLP · 1 par a medida + estuche + garantía 1 año</p>
-              <div style="margin-top:16px; margin-bottom:8px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+              <div id="modal-mp-badge" style="margin-top:16px; margin-bottom:8px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
                 <div style="display:flex; align-items:center; gap:8px;">
                   <span style="font-size:0.82rem; font-weight:700; color:#009ee3; letter-spacing:0.03em;">Pago seguro con Mercado Pago</span>
                 </div>
@@ -2013,7 +2013,7 @@
             <div class="modal-step-num">2</div>
             <div class="modal-step-content">
               <h4>Coordinamos tu cita</h4>
-              <p>Confirmado el pago, escríbenos por WhatsApp para agendar la toma de molde en Santiago, Viña del Mar o a domicilio.</p>
+              <p>Escríbenos por WhatsApp para agendar la toma de molde en Santiago, Viña del Mar o a domicilio.</p>
             </div>
           </div>
         </div>
@@ -2252,6 +2252,7 @@
       var mpPublicKey = null;
       var mpInstance  = null;
       var brickCtrl   = null;
+      var CARD_PAYMENTS_ENABLED = false; // desactivado hasta vincular credenciales de Mercado Pago de la dueña
 
       function getMpPublicKey() {
         if (mpPublicKey) return Promise.resolve(mpPublicKey);
@@ -2265,23 +2266,38 @@
         var waBtn     = document.getElementById('modal-wa-pay-btn');
         var successEl = document.getElementById('payment-success');
         var errorEl   = document.getElementById('payment-error');
+        var mpBadge   = document.getElementById('modal-mp-badge');
+        var title     = document.getElementById('modal-step1-title');
         if (!container) return;
 
         successEl.style.display = 'none';
         errorEl.style.display   = 'none';
 
-        if (qty >= 4) {
+        var prices = { 1: 60000, 2: 120000, 3: 180000 };
+        var total  = prices[qty] + (delivery ? 7000 : 0);
+
+        if (!CARD_PAYMENTS_ENABLED || qty >= 4) {
           container.style.display = 'none';
           waBtn.style.display     = 'flex';
+          if (mpBadge) mpBadge.style.display = 'none';
           if (brickCtrl) { brickCtrl.unmount(); brickCtrl = null; }
+          if (qty >= 4) {
+            title.textContent = 'Consulta disponibilidad';
+            waBtn.textContent  = 'Consultar por WhatsApp';
+            waBtn.href = 'https://wa.me/56988054715?text=Hola!%20Quiero%20consultar%20precio%20para%20m%C3%A1s%20de%203%20pares%20de%20OTOPUSH.';
+          } else {
+            title.textContent = 'Reserva tu cupo';
+            waBtn.textContent  = 'Reservar por WhatsApp';
+            var msg = 'Hola! Quiero reservar ' + qty + ' par' + (qty > 1 ? 'es' : '') + ' de OTOPUSH' + (delivery ? ' con despacho a domicilio' : '') + ' (Total: $' + total.toLocaleString('es-CL') + ' CLP). ¿Cómo coordino el pago?';
+            waBtn.href = 'https://wa.me/56988054715?text=' + encodeURIComponent(msg);
+          }
           return;
         }
 
+        if (mpBadge) mpBadge.style.display = 'flex';
+        title.textContent = 'Paga tu reserva';
         container.style.display = 'block';
         waBtn.style.display     = 'none';
-
-        var prices = { 1: 60000, 2: 120000, 3: 180000 };
-        var total  = prices[qty] + (delivery ? 7000 : 0);
 
         Promise.resolve()
           .then(function () { return brickCtrl ? brickCtrl.unmount() : null; })
