@@ -5,13 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OTOPUSH - Protege tu Audición para Siempre | Santiago y Viña del Mar</title>
   <meta name="description" content="Protectores auditivos a medida. Previene exostosis, daño auditivo permanente y cirugías futuras. Garantía 1 año. Servicio a domicilio. $60.000 CLP.">
+  <link rel="canonical" href="https://otopush.cl/">
   <meta property="og:title" content="OTOPUSH - Protege tu Audición para Siempre">
   <meta property="og:description" content="Previene exostosis y daño auditivo permanente. Toma de molde en Santiago y Viña del Mar. Garantía 1 año. $60.000 CLP.">
-  <meta property="og:image" content="logo.png">
+  <meta property="og:image" content="https://otopush.cl/logo.png">
+  <meta property="og:url" content="https://otopush.cl/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="OTOPUSH - Protege tu Audición para Siempre">
   <meta name="twitter:description" content="Previene exostosis y daño auditivo permanente. Garantía 1 año. $60.000 CLP.">
+  <meta name="twitter:image" content="https://otopush.cl/logo.png">
   <link rel="icon" type="image/png" href="logo.png">
 
   <script type="application/ld+json">
@@ -23,7 +27,7 @@
     "url": "https://otopush.cl",
     "telephone": "+56988054715",
     "priceRange": "$$",
-    "image": "logo.png",
+    "image": "https://otopush.cl/logo.png",
     "areaServed": [
       { "@type": "City", "name": "Santiago", "addressCountry": "CL" },
       { "@type": "City", "name": "Viña del Mar", "addressCountry": "CL" }
@@ -51,7 +55,7 @@
         {
           "@type": "Offer",
           "name": "Protectores para surfistas",
-          "description": "Previene exostosis ótica causada por agua fría y viento."
+          "description": "Previene exostósis ótica causada por agua fría y viento."
         },
         {
           "@type": "Offer",
@@ -93,9 +97,9 @@
       --white:         #FFFFFF;
       --primary-dark:  #4a5872;
       --primary-light: #6e80a0;
-      --shadow-sm:  0 2px 8px rgba(91,107,138,0.10);
-      --shadow-md:  0 4px 20px rgba(91,107,138,0.15);
-      --shadow-lg:  0 8px 32px rgba(91,107,138,0.18);
+      --shadow-sm:  0 1px 2px rgba(44,62,80,0.04), 0 4px 12px rgba(44,62,80,0.07), 0 12px 28px rgba(44,62,80,0.05);
+      --shadow-md:  0 2px 4px rgba(44,62,80,0.05), 0 8px 20px rgba(44,62,80,0.10), 0 24px 44px rgba(44,62,80,0.08);
+      --shadow-lg:  0 4px 8px rgba(44,62,80,0.06), 0 16px 32px rgba(44,62,80,0.13), 0 40px 64px rgba(44,62,80,0.10);
       --radius:     14px;
       --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
     }
@@ -452,7 +456,13 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
-      border-left: 4px solid var(--secondary);
+      border-top: 1px solid rgba(255,255,255,0.9);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .problema-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
     }
 
     .problema-icon { font-size: 2rem; line-height: 1; }
@@ -529,13 +539,12 @@
       border-radius: var(--radius);
       padding: 28px 24px;
       box-shadow: var(--shadow-sm);
-      border: 2px solid transparent;
-      transition: all 0.25s ease;
+      border-top: 1px solid rgba(255,255,255,0.9);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
     .benefit-card:hover {
-      border-color: var(--secondary);
-      transform: translateY(-3px);
+      transform: translateY(-6px);
       box-shadow: var(--shadow-md);
     }
 
@@ -658,13 +667,13 @@
       border-radius: var(--radius);
       padding: 24px 18px;
       text-align: center;
-      border: 2px solid transparent;
-      transition: all 0.25s ease;
+      box-shadow: var(--shadow-sm);
+      border-top: 1px solid rgba(255,255,255,0.9);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
     .uso-card:hover {
-      border-color: var(--secondary);
-      transform: translateY(-3px);
+      transform: translateY(-6px);
       box-shadow: var(--shadow-md);
     }
 
@@ -1543,11 +1552,13 @@
         alt="Logo OTOPUSH - Protectores Auditivos a Medida"
         class="hero-logo fade-in"
         loading="eager"
+        width="400"
+        height="400"
       >
       <div class="hero-tagline fade-in fade-in-delay-1">Protección Auditiva Personalizada</div>
       <h1 class="fade-in fade-in-delay-1">Protección auditiva<br>hecha para ti</h1>
       <p class="hero-sub fade-in fade-in-delay-2">
-        Moldes personalizados para tus oídos. Mejor ajuste, mayor comodidad y protección real — fabricados por profesionales en Santiago y Viña del Mar.
+        Protectores auditivos con forma de tu oído, completamente personalizados. Fabricados por flga. María Jesús Barrios Porzio, especialista en protección auditiva.
       </p>
       <div class="hero-buttons fade-in fade-in-delay-3">
         <button class="btn btn-primary open-modal" aria-haspopup="dialog">
@@ -1561,7 +1572,7 @@
       </div>
       <p class="hero-locations fade-in fade-in-delay-4">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        Santiago &amp; Viña del Mar · Servicio a domicilio disponible
+        Viña del Mar &amp; Santiago · Ocasionalmente en Regiones
       </p>
     </div>
   </section>
@@ -1575,19 +1586,19 @@
       <p class="section-subtitle fade-in fade-in-delay-1">El ruido es invisible, pero su daño es permanente. El oído no se regenera.</p>
       <div class="problema-grid">
         <div class="problema-card fade-in fade-in-delay-1">
-          <div class="problema-icon" aria-hidden="true">⚡</div>
-          <h3>Daño instantáneo</h3>
-          <p>Exposiciones breves a sonidos intensos — conciertos, detonaciones o maquinaria — pueden causar pérdida auditiva irreversible en minutos.</p>
+          <div class="problema-icon" aria-hidden="true">🏄</div>
+          <h3>Oído del surfista</h3>
+          <p>El agua fría y el viento generan exostósis de conducto auditivo: un crecimiento óseo que impide la ventilación, atrapa agua, provoca infecciones, sensación de oído tapado, disminución de la audición y dolor. Puede requerir cirugía.</p>
         </div>
         <div class="problema-card fade-in fade-in-delay-2">
+          <div class="problema-icon" aria-hidden="true">⚡</div>
+          <h3>Daño instantáneo</h3>
+          <p>Exposiciones breves a sonidos intensos, como conciertos, detonaciones o maquinaria, pueden causar pérdida auditiva irreversible en minutos.</p>
+        </div>
+        <div class="problema-card fade-in fade-in-delay-3">
           <div class="problema-icon" aria-hidden="true">📉</div>
           <h3>Daño acumulativo</h3>
           <p>La exposición prolongada a ruidos moderados deteriora tu audición poco a poco. Para cuando lo notas, ya hay pérdida significativa.</p>
-        </div>
-        <div class="problema-card fade-in fade-in-delay-3">
-          <div class="problema-icon" aria-hidden="true">🏄</div>
-          <h3>Oído del surfista</h3>
-          <p>El agua fría y el viento generan exostosis ótica, un crecimiento óseo doloroso que puede requerir cirugía. La prevención es clave.</p>
         </div>
         <div class="problema-card fade-in fade-in-delay-4">
           <div class="problema-icon" aria-hidden="true">🔌</div>
@@ -1611,7 +1622,7 @@
           <h3>Protección ilusoria</h3>
           <ul class="compare-list" aria-label="Desventajas del tapón genérico">
             <li><span class="icon" aria-hidden="true">❌</span><span>Se sale en movimiento, no protege</span></li>
-            <li><span class="icon" aria-hidden="true">❌</span><span>Incómodo — dejas de usarlo</span></li>
+            <li><span class="icon" aria-hidden="true">❌</span><span>Incómodo: dejas de usarlo</span></li>
             <li><span class="icon" aria-hidden="true">❌</span><span>Deja espacios: el ruido entra igual</span></li>
             <li><span class="icon" aria-hidden="true">❌</span><span>Puede irritar el canal auditivo</span></li>
             <li><span class="icon" aria-hidden="true">❌</span><span>Se deteriora rápido, compras una y otra vez</span></li>
@@ -1621,7 +1632,7 @@
           <div class="compare-label">OTOPUSH</div>
           <h3>Protección real para años</h3>
           <ul class="compare-list" aria-label="Ventajas de OTOPUSH">
-            <li><span class="icon" aria-hidden="true">✅</span><span>Ajuste exacto — no se mueve, no se cae</span></li>
+            <li><span class="icon" aria-hidden="true">✅</span><span>Ajuste exacto: no se mueve, no se cae</span></li>
             <li><span class="icon" aria-hidden="true">✅</span><span>Tan cómodo que se olvida que se lleva puesto</span></li>
             <li><span class="icon" aria-hidden="true">✅</span><span>Aislamiento total, protección máxima</span></li>
             <li><span class="icon" aria-hidden="true">✅</span><span>Material hipoalergénico, sin irritación</span></li>
@@ -1647,9 +1658,10 @@
             <h3>Surfistas y deportes acuáticos</h3>
           </div>
           <ul class="benefit-list">
-            <li>Previene exostosis y elimina el riesgo de cirugía futura</li>
-            <li>Evita la entrada de agua fría que daña el canal auditivo</li>
-            <li>Surfa sin miedo y sin interrupciones por dolor de oído</li>
+            <li>Previene exostósis y elimina el riesgo de cirugía futura</li>
+            <li>Practica cualquier deporte acuático sin molestias</li>
+            <li>Evita infecciones al oído</li>
+            <li>Previene perforaciones timpánicas por impacto de agua</li>
           </ul>
         </div>
 
@@ -1730,32 +1742,22 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
           </div>
           <h3>Compra online</h3>
-          <p>Paga con Mercado Pago y asegura tu cupo.</p>
-          <span class="step-badge">Paso 1 — Asegura tu lugar</span>
+          <p>Paga con Mercado Pago.</p>
+          <span class="step-badge">Paso 1: Asegura tu lugar</span>
         </div>
-        <div class="step-connector" aria-hidden="true"></div>
         <div class="step fade-in fade-in-delay-2">
           <div class="step-number" aria-hidden="true">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.95a16 16 0 0 0 6.29 6.29l.62-.62a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           </div>
           <h3>Te contactamos</h3>
-          <p>Te escribimos por WhatsApp para coordinar día y ciudad.</p>
+          <p>Te escribimos por WhatsApp para agendar tu cita.</p>
         </div>
-        <div class="step-connector" aria-hidden="true"></div>
         <div class="step fade-in fade-in-delay-3">
-          <div class="step-number" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg>
-          </div>
-          <h3>Toma de molde</h3>
-          <p>Sesión de ~20 min en Santiago, Viña del Mar o a domicilio.</p>
-        </div>
-        <div class="step-connector" aria-hidden="true"></div>
-        <div class="step fade-in fade-in-delay-4">
           <div class="step-number" aria-hidden="true">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
-          <h3>Recibe tus protectores</h3>
-          <p>Fabricados a medida. Listos en pocos días. Con garantía de 1 año.</p>
+          <h3>Toma de molde</h3>
+          <p>Toma de molde (~20 min) y entrega de tus protectores fabricados a medida.</p>
           <span class="step-badge">Garantía incluida</span>
         </div>
       </div>
@@ -1772,16 +1774,16 @@
 
       <div class="galeria-grid">
         <div class="galeria-item fade-in fade-in-delay-1">
-          <img src="tapones.png" alt="Protectores auditivos OTOPUSH a medida" loading="lazy">
+          <img src="tapones.jpg" alt="Protectores auditivos OTOPUSH a medida" loading="lazy" width="900" height="809">
         </div>
         <div class="galeria-item fade-in fade-in-delay-2">
-          <img src="ramon.png" alt="Ramón Navarro con protectores OTOPUSH" loading="lazy">
+          <img src="ramon.jpg" alt="Ramón Navarro con protectores OTOPUSH" loading="lazy" width="753" height="900">
         </div>
         <div class="galeria-item fade-in fade-in-delay-3">
-          <img src="guille.png" alt="Guillermo Satt con protectores OTOPUSH" loading="lazy">
+          <img src="guille.jpg" alt="Guillermo Satt con protectores OTOPUSH" loading="lazy" width="867" height="900">
         </div>
         <div class="galeria-item fade-in fade-in-delay-4">
-          <img src="ruy.png" alt="Ruy Barbosa con protectores OTOPUSH" loading="lazy">
+          <img src="ruy.jpg" alt="Ruy Barbosa con protectores OTOPUSH" loading="lazy" width="579" height="900">
         </div>
       </div>
 
@@ -1831,7 +1833,7 @@
         </div>
 
         <div class="qty-context" id="qty-context" aria-live="polite">
-          Para ti — un solo par a medida.
+          Para ti: un solo par a medida.
         </div>
 
         <!-- Delivery toggle -->
@@ -1878,7 +1880,7 @@
        FOOTER
   ======================== -->
   <footer>
-    <img src="logo.png" alt="Logo OTOPUSH" class="footer-logo" loading="lazy">
+    <img src="logo.png" alt="Logo OTOPUSH" class="footer-logo" loading="lazy" width="400" height="400">
     <nav class="footer-links" aria-label="Redes sociales">
       <a href="https://instagram.com/oto.push" target="_blank" rel="noopener" aria-label="Instagram de OTOPUSH">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
@@ -1889,7 +1891,7 @@
         +56 9 8805 4715
       </a>
     </nav>
-    <p class="footer-brand">OTOPUSH — Protectores Auditivos a Medida</p>
+    <p class="footer-brand">OTOPUSH: Protectores Auditivos a Medida</p>
     <p class="footer-location">Santiago y Viña del Mar, Chile · Servicio a domicilio disponible</p>
     <p class="footer-copy">&copy; 2026 OTOPUSH. Todos los derechos reservados.</p>
   </footer>
@@ -1920,7 +1922,6 @@
     <div class="modal-box">
       <div class="modal-header">
         <h3 id="modal-title">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:-3px;margin-right:8px;" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           Agenda tu cita de moldeo
         </h3>
         <button class="modal-close" id="modal-close-btn" aria-label="Cerrar">✕</button>
@@ -1975,18 +1976,33 @@
             <div class="modal-step-num">1</div>
             <div class="modal-step-content">
               <h4>Paga tu reserva</h4>
-              <p id="modal-step1-desc">$60.000 CLP · 1 par a medida + estuche + toma de molde + garantía 1 año</p>
+              <p id="modal-step1-desc">$60.000 CLP · 1 par a medida + estuche + garantía 1 año</p>
+              <div style="margin-top:16px; margin-bottom:8px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span style="font-size:0.82rem; font-weight:700; color:#009ee3; letter-spacing:0.03em;">Pago seguro con Mercado Pago</span>
+                </div>
+                <svg width="80" height="20" viewBox="0 0 120 30" aria-label="Mercado Pago">
+                  <rect width="120" height="30" rx="4" fill="#009ee3"/>
+                  <text x="60" y="20" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">Mercado Pago</text>
+                </svg>
+              </div>
+              <div id="cardPaymentBrick_container"></div>
               <a
-                href="#"
+                href="https://wa.me/56988054715?text=Hola!%20Quiero%20consultar%20precio%20para%20m%C3%A1s%20de%203%20pares%20de%20OTOPUSH."
                 target="_blank"
                 rel="noopener"
-                class="btn btn-mp"
-                id="modal-mp-btn"
-                style="margin-top:14px; width:100%;"
+                class="btn btn-whatsapp"
+                id="modal-wa-pay-btn"
+                style="display:none; margin-top:14px; width:100%;"
               >
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.5 13.5h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3a.5.5 0 0 1 1 0v3h3a.5.5 0 0 1 0 1z"/></svg>
-                Pagar con Mercado Pago
+                Consultar por WhatsApp
               </a>
+              <div id="payment-success" style="display:none; text-align:center; padding:24px 0;">
+                <div style="font-size:3rem; margin-bottom:12px;">✅</div>
+                <h4 style="color:var(--primary); margin-bottom:8px;">¡Pago confirmado!</h4>
+                <p style="color:#5a6a7a; font-size:0.9rem; margin-bottom:16px;">Te escribiremos por WhatsApp para coordinar tu cita.</p>
+              </div>
+              <div id="payment-error" style="display:none; background:#fff0f0; border:1px solid #ffcdd2; border-radius:10px; padding:14px; margin-top:12px; font-size:0.85rem; color:#c62828;"></div>
             </div>
           </div>
 
@@ -2003,12 +2019,13 @@
         </div>
 
         <div class="modal-guarantee">
-          <span aria-hidden="true">🛡️</span>
           <span>Garantía de 1 año incluida · Si no queda bien, lo corregimos sin costo.</span>
         </div>
       </div>
     </div>
   </div>
+
+  <script src="https://sdk.mercadopago.com/js/v2"></script>
 
   <!-- ========================
        JS
@@ -2040,10 +2057,10 @@
 
       /* ----- Quantity selector (precio section) ----- */
       var qtyContextMessages = {
-        1: 'Para ti — un solo par a medida.',
-        2: '👫 Ideal para parejas — una sola cita, dos protecciones.',
-        3: '👨‍👩‍👧 Para familia o amigos — coordinamos en una visita.',
-        4: '🏢 Para tu equipo — podemos ir a domicilio.'
+        1: 'Para ti: un solo par a medida.',
+        2: '👫 Ideal para parejas: una sola cita, dos protecciones.',
+        3: '👨‍👩‍👧 Para familia o amigos: coordinamos en una visita.',
+        4: '🏢 ¿Precios especiales para tu equipo? Escríbenos por WhatsApp.'
       };
 
       var priceDisplay = document.getElementById('price-display');
@@ -2081,6 +2098,7 @@
         if (modalDeliveryCheck) modalDeliveryCheck.checked = val;
         updatePriceDisplay();
         syncModalQty(selectedQty);
+        if (overlay.classList.contains('open')) renderBrick(selectedQty, val);
       }
 
       if (deliveryCheck) {
@@ -2120,10 +2138,10 @@
       var modalMpBtn   = document.getElementById('modal-mp-btn');
 
       var modalQtyContextMessages = {
-        1: '1 par a medida + estuche + toma de molde + garantía 1 año',
-        2: '2 pares a medida + estuche x2 + toma de molde x2 + garantía 1 año',
-        3: '3 pares a medida + estuche x3 + toma de molde x3 + garantía 1 año',
-        4: '4 pares a medida + estuche x4 + toma de molde x4 + garantía 1 año'
+        1: '1 par a medida + estuche + garantía 1 año',
+        2: '2 pares a medida + estuche x2 + garantía 1 año',
+        3: '3 pares a medida + estuche x3 + garantía 1 año',
+        4: '4 pares a medida + estuche x4 + garantía 1 año'
       };
 
       function updateModalQty(qty, price) {
@@ -2164,6 +2182,7 @@
           }
           if (priceDisplay) priceDisplay.textContent = formatPrice(price);
           if (qtyContext)   qtyContext.textContent   = qtyContextMessages[qty];
+          renderBrick(qty, modalDeliveryCheck ? modalDeliveryCheck.checked : false);
         });
       });
 
@@ -2173,11 +2192,13 @@
         overlay.classList.add('open');
         document.body.style.overflow = 'hidden';
         closeBtn.focus();
+        renderBrick(selectedQty, modalDeliveryCheck ? modalDeliveryCheck.checked : false);
       }
 
       function closeModal() {
         overlay.classList.remove('open');
         document.body.style.overflow = '';
+        if (brickCtrl) { brickCtrl.unmount(); brickCtrl = null; }
       }
 
       openers.forEach(function (btn) {
@@ -2226,6 +2247,93 @@
           }
         });
       });
+
+      /* ----- Mercado Pago Card Payment Brick ----- */
+      var mpPublicKey = null;
+      var mpInstance  = null;
+      var brickCtrl   = null;
+
+      function getMpPublicKey() {
+        if (mpPublicKey) return Promise.resolve(mpPublicKey);
+        return fetch('/api/config')
+          .then(function (r) { return r.json(); })
+          .then(function (d) { mpPublicKey = d.publicKey; return mpPublicKey; });
+      }
+
+      function renderBrick(qty, delivery) {
+        var container = document.getElementById('cardPaymentBrick_container');
+        var waBtn     = document.getElementById('modal-wa-pay-btn');
+        var successEl = document.getElementById('payment-success');
+        var errorEl   = document.getElementById('payment-error');
+        if (!container) return;
+
+        successEl.style.display = 'none';
+        errorEl.style.display   = 'none';
+
+        if (qty >= 4) {
+          container.style.display = 'none';
+          waBtn.style.display     = 'flex';
+          if (brickCtrl) { brickCtrl.unmount(); brickCtrl = null; }
+          return;
+        }
+
+        container.style.display = 'block';
+        waBtn.style.display     = 'none';
+
+        var prices = { 1: 60000, 2: 120000, 3: 180000 };
+        var total  = prices[qty] + (delivery ? 7000 : 0);
+
+        Promise.resolve()
+          .then(function () { return brickCtrl ? brickCtrl.unmount() : null; })
+          .then(function () {
+            brickCtrl = null;
+            container.innerHTML = '';
+            return getMpPublicKey();
+          })
+          .then(function (publicKey) {
+            if (!mpInstance) mpInstance = new MercadoPago(publicKey, { locale: 'es-CL' });
+            return mpInstance.bricks().create('cardPayment', 'cardPaymentBrick_container', {
+              initialization: { amount: total },
+              customization: {
+                paymentMethods: { maxInstallments: 12 }
+              },
+              callbacks: {
+                onReady: function () {},
+                onSubmit: function (formData) {
+                  errorEl.style.display = 'none';
+                  return fetch('/api/pay', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(Object.assign({}, formData, { qty: qty, delivery: delivery })),
+                  })
+                  .then(function (r) { return r.json(); })
+                  .then(function (data) {
+                    if (data.status === 'approved') {
+                      container.style.display = 'none';
+                      successEl.style.display = 'block';
+                      setTimeout(function () {
+                        window.open(
+                          'https://wa.me/56988054715?text=Hola!%20Pagu%C3%A9%20mi%20reserva%20OTOPUSH%20(ID%3A%20' + data.id + ').%20%C2%BFCu%C3%A1ndo%20me%20puedo%20atender%3F',
+                          '_blank'
+                        );
+                      }, 2000);
+                    } else {
+                      errorEl.textContent = 'Pago no aprobado (' + (data.statusDetail || data.status) + '). Intenta con otra tarjeta.';
+                      errorEl.style.display = 'block';
+                    }
+                  })
+                  .catch(function () {
+                    errorEl.textContent = 'Error de conexión. Intenta nuevamente.';
+                    errorEl.style.display = 'block';
+                  });
+                },
+                onError: function (err) { console.error('MP Brick error:', err); }
+              }
+            });
+          })
+          .then(function (ctrl) { brickCtrl = ctrl; })
+          .catch(function (e) { console.error('Brick init error:', e); });
+      }
 
     })();
   </script>

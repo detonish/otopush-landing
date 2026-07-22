@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://otopush.cl/sitemap.xml
