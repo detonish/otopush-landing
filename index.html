@@ -2166,9 +2166,8 @@
       modalQtyBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
           var qty   = parseInt(this.dataset.modalQty, 10);
-          var price = parseInt(this.dataset.modalPrice, 10);
           selectedQty = qty;
-          updateModalQty(qty, price);
+          syncModalQty(qty);
 
           /* sync section selector */
           qtyBtns.forEach(function (b) {
@@ -2180,7 +2179,7 @@
             secBtn.classList.add('active');
             secBtn.setAttribute('aria-pressed', 'true');
           }
-          if (priceDisplay) priceDisplay.textContent = formatPrice(price);
+          if (priceDisplay) updatePriceDisplay();
           if (qtyContext)   qtyContext.textContent   = qtyContextMessages[qty];
           renderBrick(qty, modalDeliveryCheck ? modalDeliveryCheck.checked : false);
         });
