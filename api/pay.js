@@ -1,5 +1,5 @@
 const PRICES = { 1: 60000, 2: 120000, 3: 180000 }
-const DELIVERY_COST = 7000
+const DELIVERY_COST = 10000
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).end()
